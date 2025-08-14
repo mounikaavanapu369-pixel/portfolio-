@@ -1,0 +1,154 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  background-attachment: fixed;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background-color: rgba(15, 32, 39, 0.9);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 24px;
+  color: #00d8ff;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Section Styling */
+section {
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 60px 30px;
+  max-width: 1000px;
+  margin: 30px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  color: #f1f1f1;
+}
+h2, h3 {
+  color: #00d8ff;
+}
+span {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* Home */
+.home-section {
+  text-align: center;
+}
+.typing-text {
+  font-size: 24px;
+  font-style: italic;
+  margin-top: 10px;
+}
+.social-icons {
+  margin-top: 15px;
+}
+.social-icons a {
+  color: #ffffff;
+  margin: 0 10px;
+  font-size: 24px;
+}
+.social-icons a:hover {
+  color: #00d8ff;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+.skills-grid li {
+  background: rgba(0, 216, 255, 0.2);
+  padding: 10px;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Projects */
+.project {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-left: 5px solid #00d8ff;
+  margin-bottom: 15px;
+}
+.project a {
+  color: #00d8ff;
+  text-decoration: none;
+}
+
+/* Email Styling */
+a[href^="mailto:"] {
+  color: #ff9800;
+  font-weight: bold;
+  text-decoration: underline;
+}
+a[href^="mailto:"]:hover {
+  color: #ffffff;
+  background-color: #ff9800;
+  padding: 2px 5px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Phone Styling */
+a[href^="tel:"] {
+  color: #4caf50;
+  font-weight: bold;
+  text-decoration: underline;
+}
+a[href^="tel:"]:hover {
+  color: #ffffff;
+  background-color: #4caf50;
+  padding: 2px 5px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(15, 32, 39, 0.95);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+}

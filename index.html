@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avanapu Mounika - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Avanapu Mounika</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="home-section">
+    <h2>Hi, I'm <span>Avanapu Mounika</span></h2>
+    <p class="typing-text"></p>
+    <div class="social-icons">
+      <a href="https://github.com/mounikaavanapu369-pixel" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/mounika-avanapu-2b9254352/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a B.Tech CSE student at Parul University with a passion for frontend development. I love turning ideas into responsive, user-friendly websites.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills-grid">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>EcoGarden – Sustainable Plant Shop Landing Page</h3>
+      <p>A fully responsive, eco-friendly landing page showcasing products, sustainability features, and newsletter signup.</p>
+      <a href="https://github.com/mounikaavanapu369-pixel/ecogarden-landing" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Temperature Converter</h3>
+      <p>A simple and interactive web app to convert between Celsius, Fahrenheit, and Kelvin with an elegant UI.</p>
+      <a href="https://github.com/mounikaavanapu369-pixel/temperature-converter" target="_blank">View on GitHub</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:mounikaavanapu369@gmail.com">mounikaavanapu369@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Avanapu Mounika</p>
+  </footer>
+
+  <script>
+    const typingText = document.querySelector('.typing-text');
+    const texts = ["a Web Developer", "a Problem Solver", "a Tech Enthusiast"];
+    let i = 0, j = 0, currentText = '', isDeleting = false;
+
+    function type() {
+      if (i < texts.length) {
+        if (!isDeleting && j <= texts[i].length) {
+          currentText = texts[i].substring(0, j++);
+        } else if (isDeleting && j >= 0) {
+          currentText = texts[i].substring(0, j--);
+        }
+
+        typingText.textContent = currentText;
+
+        if (j === texts[i].length) isDeleting = true;
+        if (isDeleting && j === 0) {
+          isDeleting = false;
+          i = (i + 1) % texts.length;
+        }
+        setTimeout(type, isDeleting ? 50 : 150);
+      }
+    }
+    type();
+  </script>
+</body>
+</html>
